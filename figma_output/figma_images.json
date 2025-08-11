@@ -1,0 +1,10 @@
+{
+  "error": false,
+  "status": 200,
+  "meta": {
+    "images": {
+      "8e074975b698e61e3ca737195a1105f1a453c465": "https://s3-alpha-sig.figma.com/img/8e07/4975/b698e61e3ca737195a1105f1a453c465?Expires=1745193600&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=U-u-tPRsLoLRCKOdZpLFYSrtDeWCxosf82Jxyhr~QEi4GTTp-~TjSxtcRuCUELhtQ7iTYE8BQ23QZwiJwiQlvmT2zv1Gvyr66y0AxlqpuSsmxq5vhB22CehPTjkA8fvGnLUgL21khW1fNH-kuDf4a6FQ1RajZz0OGDwNBgtZ7Ep0IhIR80GiFGlxpmIvfAfHX28QFnuL7swXNf1ff1xYHSQEUd6AfPWWoNNlsXhqPuGZ5nVjLvtVd7420fWGAh8AByKXHgX4ubheZL00UEzmuOZI-N-kkWBjwRZmyhIqip9tNzAtX6Bi9jrzY3jM4lvreemAj8KpLjSdNxC7lZqcTA__"
+    }
+  },
+  "i18n": null
+}
